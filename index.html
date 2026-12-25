@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prasanna | Resume</title>
+  <meta name="description" content="Resume and bio-data of Prasanna, a third-year computer science student.">
+  <!-- Runs before the page is drawn, so dark mode does not flash white -->
+  <script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
+  <link rel="icon" href="images/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Hanken+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="index.html">Prasanna</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="bio.html">Bio-data</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="icon-button theme-button" type="button" aria-label="Switch between dark and light mode">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>
+      </button>
+      <button class="icon-button menu-button" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="hero" id="main">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>Prasanna</h1>
+        <p class="tagline">I build useful software, experiment with AI, and turn ideas into real products.</p>
+        <div class="actions">
+          <a class="button" href="bio.html">View Resume</a>
+          <a class="button outline" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+      <div class="id-hanger">
+        <div class="lanyard"></div>
+        <div class="id-card">
+          <p class="id-college">PESITM, Shivamogga</p>
+          <img src="images/profile.jpg" alt="Photo of Prasanna" width="190" height="220">
+          <p class="id-name">Prasannakumar Badiger</p>
+          <dl>
+            <dt>Branch</dt><dd>Computer Science and Engineering</dd>
+            <dt>Year</dt><dd>Third year</dd>
+            <dt>USN</dt><dd>4PM24CS102</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; 2026 Prasanna. Made for BCSL504 Web Technology Lab.</p>
+      <nav aria-label="Footer">
+        <a href="mailto:hello@prasanna.dev">Email</a>
+        <a href="https://github.com/iprasannamb" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>
+  </a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
